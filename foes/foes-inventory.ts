@@ -1,29 +1,27 @@
 import { FoeArmor, naked, rags, rustyArmor, tailcoat } from "../foe-items/foe-armors";
 import { bow, claws, fangs, FoeWeapon, jaws, tentacles } from "../foe-items/foe-weapons";
-import { Armor } from "../items/armors";
-import { Weapon } from "../items/weapons";
 
-export type FoesInventory = {
+export type FoeInventory = {
     armor: FoeArmor;
-    weapon: FoeWeapon[] | FoeWeapon; 
+    weapon: FoeWeapon[] | FoeWeapon;
 };
 
-export const sceletonInventory: FoesInventory = {
+export const skeletonInventory: FoeInventory = {
     armor: rustyArmor,
-    weapon: bow 
-}
+    weapon: bow,
+};
 
-export const zombieInventory: FoesInventory = {
+export const zombieInventory: FoeInventory = {
     armor: rags,
-    weapon: [claws, jaws]
-}
+    weapon: [claws, jaws],
+};
 
-export const slimeInventory: FoesInventory = {
+export const slimeInventory: FoeInventory = {
     armor: naked,
-    weapon: tentacles
-}
+    weapon: tentacles,
+};
 
-export const vampireInventory: FoesInventory = {
+export const vampireInventory: FoeInventory = {
     armor: tailcoat,
-    weapon: [fangs, claws]
-}
+    weapon: [fangs, claws],
+};

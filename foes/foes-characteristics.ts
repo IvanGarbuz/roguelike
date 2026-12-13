@@ -1,7 +1,6 @@
 import { defaultCharacteristics } from "../characteristics";
-import { vampireInventory } from "./foes-inventory";
-
-export type foeCharacteristics = {
+ 
+export type FoeCharacteristics = {
   HP: number;
   MP: number;
   str: number;
@@ -12,16 +11,16 @@ export type foeCharacteristics = {
   mdef: number;
 };
 
- const defaultHP = 20;
- const defaultMP = 0;
- const defaultStr = 5;
- const defaultDex = 10;
- const defaultInt = 10;
- const defaultSpeed = defaultDex * 5;
- const defaultPdef = 5;
- const defaultMdef = 5;
+const defaultHP = 20;
+const defaultMP = 0;
+const defaultStr = 5;
+const defaultDex = 10;
+const defaultInt = 10;
+const defaultSpeed = defaultDex * 5;
+const defaultPdef = 5;
+const defaultMdef = 5;
 
-export const defaultFoeCharacteristics: foeCharacteristics = {
+export const defaultFoeCharacteristics: FoeCharacteristics = {
   HP: defaultHP,
   MP: defaultMP,
   str: defaultStr,
@@ -32,36 +31,35 @@ export const defaultFoeCharacteristics: foeCharacteristics = {
   mdef: defaultMdef,
 };
 
-export const sceletonCharacteristics = {
+export const skeletonCharacteristics = {
   ...defaultCharacteristics,
-  dex: 20
+  dex: 20,
 };
 
 export const zombieCharacteristics = {
-    ...defaultCharacteristics,
-    HP: 35,
-    str: 10,
-    int: 5,
-    pdef: 15,
-    mdef: 10
+  ...defaultCharacteristics,
+  HP: 35,
+  str: 10,
+  int: 5,
+  pdef: 15,
+  mdef: 10,
 };
 
 export const slimeCharacteristics = {
-    ...defaultCharacteristics,
-    str: 8,
-    dex: 5,
-    int: 1,
-    mdef: 13
-}
+  ...defaultCharacteristics,
+  str: 8,
+  dex: 5,
+  int: 1,
+  mdef: 13,
+};
 
 export const vampireCharacteristics = {
-    ...defaultCharacteristics,
-    HP: 45,
-    MP: 50,
-    str: 30,
-    dex: 20,
-    int: 25,
-    pdef: 22,
-    mdef: 18
-}
- 
+  ...defaultCharacteristics,
+  HP: 45,
+  MP: 50,
+  str: 30,
+  dex: 20,
+  int: 25,
+  pdef: 22,
+  mdef: 18,
+};

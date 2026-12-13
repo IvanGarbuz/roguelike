@@ -1,16 +1,16 @@
-import { foeCharacteristics, sceletonCharacteristics, slimeCharacteristics, vampireCharacteristics, zombieCharacteristics } from "./foes-characteristics";
-import { FoesInventory, sceletonInventory, slimeInventory, vampireInventory, zombieInventory } from "./foes-inventory";
+import { FoeCharacteristics, skeletonCharacteristics, slimeCharacteristics, vampireCharacteristics, zombieCharacteristics } from "./foes-characteristics";
+import { FoeInventory, skeletonInventory, slimeInventory, vampireInventory, zombieInventory } from "./foes-inventory";
 
 type DungeonFoe = {
   name: string;
-  inventory: FoesInventory
-  characteristics: foeCharacteristics;
+  inventory: FoeInventory
+  characteristics: FoeCharacteristics;
 };
 
 const createDungeonFoe = (
   name: string,
-  inventory: FoesInventory,
-  characteristics: foeCharacteristics 
+  inventory: FoeInventory,
+  characteristics: FoeCharacteristics
 ): DungeonFoe => {
   return {
     name,
@@ -19,10 +19,10 @@ const createDungeonFoe = (
   };
 };
 
-const sceleton = createDungeonFoe("Sceleton", sceletonInventory, sceletonCharacteristics)
+const skeleton = createDungeonFoe("Skeleton", skeletonInventory, skeletonCharacteristics)
 
 const slime = createDungeonFoe("Slime", slimeInventory, slimeCharacteristics)
 
 const vampire = createDungeonFoe("Movart", vampireInventory, vampireCharacteristics)
 
-const zombie = createDungeonFoe("iWantYourBrain", zombieInventory, zombieCharacteristics)
+const zombie = createDungeonFoe("I want your brain", zombieInventory, zombieCharacteristics)
